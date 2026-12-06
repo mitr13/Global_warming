@@ -1,5 +1,5 @@
 # Global_warming :star:
-![ Глобальное потепление](https://yandex.ru/images/search?search_client=unknown&text=картинки+с+глобальном+потеплении&pos=33&rpt=simage&img_url=https%3A%2F%2Fstatic.vecteezy.com%2Fti%2Fgratis-vektor%2Fp1%2F24105796-klima-andern-global-erwarmen-konzept-winzig-menschen-versuchen-speichern-planet-erde-welt-umgebung-tag-okologie-gefahren-luft-verschmutzung-modern-eben-karikatur-stil-illustration-auf-weiss-hintergrund-vektor.jpg&from=tabbar&lr=103817)
+![ Глобальное потепление](https://avatars.mds.yandex.net/i?id=b076868c3f8c39a49dbe119f3e6d737452035d80-4012386-images-thumbs&n=13)
 ## Моя идея для проекта:
 > 1 Основная информация <br>
 > 2 Последствия <br>
@@ -18,5 +18,5 @@
 ## Референс:
 > 1 Буду использовать шаблоны прошлых проектов <br>
 ## Полезные ссылки:
-> 1 [ Основная информация](https://science.mail.ru/articles/2775-globalnoe-poteplenie-chto-eto-za-yavlenie-i-pochemu-ego-opasayutsya/)
-> 2 [ Советы по глобальному потеплению](https://ru.wikihow.com/бороться-с-глобальным-потеплением?ysclid=mxbnhz3wmy841331350)
+> 1 [ Основная информация](https://science.mail.ru/articles/2775-globalnoe-poteplenie-chto-eto-za-yavlenie-i-pochemu-ego-opasayutsya/) <br>
+> 2 [ Советы по глобальному потеплению](https://ru.wikihow.com/бороться-с-глобальным-потеплением?ysclid=mxbnhz3wmy841331350) <br>
